@@ -1,0 +1,22 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.import/
+
+# Mono / C# (if you use it later)
+.mono/
+*.sln
+*.csproj
+
+# Builds
+export/
+build/
+*.exe
+*.pck
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
